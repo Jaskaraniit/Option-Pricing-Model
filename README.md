@@ -11,7 +11,7 @@ Pricing, volatility forecasting, Value-at-Risk and delta hedging for USD/CNY, wi
 | Monte Carlo variance reduction | Control variate: about 3x. Antithetic: about 1.5x |
 
 ## Contents
-- `Option_Pricing_USD_CNY_Jaskaran.ipynb`: analysis with saved outputs
+- `OptionPricing_USD_CNY_Jaskaran.ipynb`: analysis with saved outputs
 - `fxoptions.py`: Garman-Kohlhagen, Greeks, CRR (European and American), Monte Carlo, GARCH by maximum likelihood, VaR test, hedging
 - `test_fxoptions.py`: put-call parity, method agreement, Greeks against finite differences, hedging on simulated paths
 - `USDCNY.csv`: daily data from Yahoo Finance
@@ -34,5 +34,5 @@ Pricing, volatility forecasting, Value-at-Risk and delta hedging for USD/CNY, wi
 ```
 pip install -r requirements.txt
 pytest
-jupyter notebook Option_Pricing_USD_CNY_Jaskaran.ipynb
+jupyter notebook OptionPricing_USD_CNY_Jaskaran.ipynb
 ```
